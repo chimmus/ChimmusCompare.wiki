@@ -218,3 +218,14 @@ plt.title(title)
 ```
 Name the graph and all that boring stuff.
 Now we check if there is a second. Then we have an if statement monster which basically tells if there was rise and growth.
+
+
+
+
+# Though process
+So after we got the green light to start the project, we decided that matplotlib was not going to cut it in terms of visuals so we read an article on terminal based graphing libraries. We stumbled upon plotext and implemented it. At first we encountered difficulties: the date format was terrible (so we used Copilot to help with that one because I am not reading through assembly code or something to figure out how the library works).
+
+Now we found out about the candle stick graph type. Then we researched on how to make it.
+Click [here](https://github.com/piccolomo/plotext/blob/master/readme/special.md) to look at the repo which we learnt a lot from.
+
+Then after that, we made some algorithms to like detect if the price rose or not and whose price is growing (we are in process of calculating in terms of percentage of rise). 
