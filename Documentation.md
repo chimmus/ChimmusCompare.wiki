@@ -4,7 +4,7 @@ This is my documentation which I wrote for my program. It includes literally how
 # Table of contents
 (yes the table of contents is very small)
 - [How?](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/Documentation#how-does-it-work)
-- [Thought Process](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/Documentation#though-process)
+- [Thought Process](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/Documentation#thought-process)
 
 
 # How does it work?
