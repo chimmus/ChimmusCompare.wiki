@@ -1,6 +1,12 @@
-# How does it work?
-
+This is my documentation which I wrote for my program. It includes literally how everything works. 
+**No LLM was used to write any part of this (maybe except like 1 or 2 lines of code).**
+# Table of contents
+(yes the table of contents is very small)
+- [How?](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/Documentation/_edit#how-does-it-work)
 - [Thought Process](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/Documentation#though-process)
+
+
+# How does it work?
 
 ```
 import os 
