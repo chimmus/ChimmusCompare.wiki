@@ -1,5 +1,7 @@
 # How does it work?
 
+[- Thought Process](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/Documentation#though-process)
+
 ```
 import os 
 from typing import Dict, Any
