@@ -1,13 +1,13 @@
 # How does it work?
 
 ```
-import os # imports operating system so we can do commands via terminal
+import os 
 from typing import Dict, Any
-from urllib.parse import urlencode # formats url
-import json # for printing json data in a readable way
-import plotext as plt # for making charts
-import requests # requests library for making requests to api server
-from dotenv import load_dotenv # reads .env files
+from urllib.parse import urlencode
+import json
+import plotext as plt
+import requests 
+from dotenv import load_dotenv 
 from datetime import datetime
 ```
 We import all the libraries required.
@@ -19,10 +19,10 @@ BASE_URL = "http://api.marketstack.com/v1/eod"
 This is the base URL. This URL will be built upon for the API request. The URL library will encode it into the correct syntax for an API request.
 
 ```
-def _get_api_key() -> str: # specifies it will be a string
-    load_dotenv() # loads dotenv from library
-    key = os.getenv("MARKETSTACK_API_KEY") # gets api key from .env
-    return key # returns the key when it is run so can be assigned to variable value
+def _get_api_key() -> str: 
+    load_dotenv() 
+    key = os.getenv("MARKETSTACK_API_KEY") 
+    return key 
 ```
 This is a function which grabs the API key from the .env file which is hopefully somewhere in the system. It uses the dotenv library.
 
@@ -51,11 +51,33 @@ The params .json list includes the information for our API request like the symb
 The function will has parameters which we can input later when calling it. It checks if the response code is correct and then it will return the response (resp.json).
 
 ```
-def _format_plotext_date(date_string: str) -> str: # we found  this code online. it basically makes it so the date format can work (we programmed this program for windows)
+def _format_plotext_date(date_string: str) -> str: 
     date_short = date_string[:10]
     try:
         return datetime.strptime(date_short, "%Y-%m-%d").strftime("%d/%m/%Y")
     except ValueError as exc:
         raise ValueError("Date Form should be: %d/%m/%Y") from exc
 ```
-This program was designed for multiple systems, the previous version did not work for Windows 11 so we found this.
+This program was designed for multiple systems, the previous version did not work for Windows 11 so we found this. It is designed to give back a string to the user. It does something by slicing the date format. It also just gives the date, not the exact time.
+
+```
+while True: 
+    meoow = input("Enter your stock symbol(s): ").strip()
+    symbols = meoow.upper().split() # splitting the symbols up
+    if not symbols:
+        continue
+```
+Now this is the start of our loop. The .strip() basically removes the spaces in the front and back of the input so our user doesn't crash the program for a simple mistake. Then we make the symbols upper case for formatting reasons, and also split the symbols in 2.
+Now if the symbols are empty, we restart the loop with continue. The symbols var is actually a list!
+
+```
+    ouch = symbols[0]
+    data = fetch_eod_data(ouch, 7)
+    prices = data["data"]
+    prices.reverse()
+```
+Now we get the first entry of the symbols list and assign to ouch.
+Call function to get the data for stock symbol ouch for 7 days. The data will be put into the data variable as a .json as the function returns resp.json.
+We then make the prices list and get the data part of the json from data (yes I know confusing).
+Then we reverse the prices list so its in the order that we want.
+
