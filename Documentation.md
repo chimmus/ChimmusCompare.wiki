@@ -81,3 +81,140 @@ Call function to get the data for stock symbol ouch for 7 days. The data will be
 We then make the prices list and get the data part of the json from data (yes I know confusing).
 Then we reverse the prices list so its in the order that we want.
 
+```
+    second = symbols[1] if len(symbols) > 1 else None
+    if second:
+        data2 = fetch_eod_data(second, 7)
+        prices2 = data2["data"]
+        prices2.reverse()
+```
+Now we check if there is a second entry in the symbol list, if yes -> we go do the exact same thing as before, except that we just add a 2 next to all the variable names.
+
+```
+    plt.clear_terminal() 
+    plt.clear_data() # clear plot data
+    plt.clear_figure() # clear the plot
+    print(json.dumps(prices, indent=4))
+    print(json.dumps(prices2, indent=4))
+```
+So next we use the plotext built in command to clear the terminal. Compared to using the os to clear the terminal, this is more friendly as we don't have to make more if statements depending on the operating system.
+We also print out the json responses so we can actually troubleshoot.
+
+```
+    dates = []
+    closes = []
+    opens = []
+    highs = []
+    lows = []
+    for day in prices: # for every day in prices we we add the thing to the list
+        dates.append(_format_plotext_date(day["date"]))
+        closes.append(day["close"])
+        opens.append(day["open"])
+        highs.append(day["high"])
+        lows.append(day["low"])
+```
+So now we can start on the lists. We define 5 lists.
+Then for every entry in the prices list which we made earlier, we add (append) the date format (this is from an earlier function we made), closing price, opening price, high and low.
+
+```
+    if closes:
+        growth1 = closes[-1] - closes[0]
+    else:
+        growth1 = 0
+    better1 = 0
+    for i in range(1, len(closes)):
+        if closes[i] > closes[i - 1]:
+            better1 += 1
+        elif closes[i] < closes[i - 1]:
+            better1 -= 1
+```
+This is a simple algorithm which calculates the amount of times the price (closing) rose - the price lowering.
+Then we calculate the closing price on day 7 against the closing price on day 1.
+
+```
+candle_data = { 
+        "Open": opens,
+        "High": highs,
+        "Low": lows,
+        "Close": closes,
+    }
+
+    plt.candlestick(
+        dates,
+        data=candle_data,
+        colors=["red+", "green+"], 
+        label=ouch,
+    )
+```
+We start making a .json var which tells the candle stick what data it will hold.
+Then we actually create the candlestick, for simplicity, we made a line break for each argument. Basically it makes a dates axis and refers to the candle_data. Then we get the colours red and green.
+And we make a key called ouch which basically helps us differentiate which is which.
+
+```
+    if second and "prices2" in locals(): # checks if there is a second symbol
+        dates2 = []
+        closes2 = []
+        opens2 = []
+        highs2 = []
+        lows2 = []
+        for day in prices2: # gets the closes and all that
+            dates2.append(_format_plotext_date(day["date"]))
+            closes2.append(day["close"])
+            opens2.append(day["open"])
+            highs2.append(day["high"])
+            lows2.append(day["low"])
+        
+        better2 = 0
+        for i in range(1, len(closes2)):
+            if closes2[i] > closes2[i - 1]:
+                better2 += 1
+            elif closes2[i] < closes2[i - 1]:
+                better2 -= 1
+        if closes2:
+            growth2 = closes2[-1] - closes2[0]
+        else:
+            growth2 = 0
+        candle_data2 = {
+            "Open": opens2,
+            "High": highs2,
+            "Low": lows2,
+            "Close": closes2,
+        }
+        plt.candlestick( # adds it to the graph
+            dates2,
+            data=candle_data2,
+            colors=["blue+", "orange+"], # colours for symbol 2
+            label=second,
+        )
+
+    if second:
+        title = f"{ouch} vs {second}"
+    else:
+        title = ouch
+```
+For the first part of this we do the exact same thing as before (after we check that there is a second symbol).
+However, at the end, we check if there is a second stock symbol, if yes then we name the graph {ouch} vs {second}.
+
+```
+plt.title(title)
+    plt.xlabel("Date")
+    plt.ylabel("Price (USD)")
+    plt.show()
+    if second:
+        if better1 > better2:
+            print(f"{ouch}'s price rises more than {second}!")
+        elif better2 > better1:
+            print(f"{second}'s price rise more than {ouch}!")
+        if better1 == better2:
+            print(f"rising seems to be the same!")
+    if second:
+        if growth1 > growth2:
+            print(f"{ouch} grew more than {second}!")
+        elif growth2 > growth1:
+            print(f"{second} grew more than {ouch}!")
+        if growth1 == growth2:
+            print(f"growth seems to be the same!")
+    # eventually we will track the percentage growth to truly track
+```
+Name the graph and all that boring stuff.
+Now we check if there is a second. Then we have an if statement monster which basically tells if there was rise and growth.
