@@ -238,3 +238,5 @@ Now we found out about the candle stick graph type. Then we researched on how to
 Click [here](https://github.com/piccolomo/plotext/blob/master/readme/special.md) to look at the repo which we learnt a lot from.
 
 Then after that, we made some algorithms to like detect if the price rose or not and whose price is growing (we are in process of calculating in terms of percentage of rise). 
+## C.L.I.C.K.
+CLICK is an open source python library used for making CLIs (hence the name Command Line Interface Creation Kit). I have tried experimenting with it. However due to my limited knowledge of .toml and time constraints (aka. procrastination), I chose not to use it but rather to split the input into 2 and store them in a list.
