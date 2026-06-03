@@ -224,7 +224,7 @@ Now we check if there is a second. Then we have an if statement monster which ba
 
 
 
-# Though process
+# Thought process
 So after we got the green light to start the project, we decided that matplotlib was not going to cut it in terms of visuals so we read an article on terminal based graphing libraries. We stumbled upon plotext and implemented it. At first we encountered difficulties: the date format was terrible (so we used Copilot to help with that one because I am not reading through assembly code or something to figure out how the library works).
 
 Now we found out about the candle stick graph type. Then we researched on how to make it.
