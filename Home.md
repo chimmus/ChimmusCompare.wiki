@@ -21,3 +21,4 @@
 - [Plotext](https://pypi.org/project/plotext/)
 - [Dotenv](https://pypi.org/project/python-dotenv/)
 
+Make sure you are using the branch 'Compare'. The 'main' branch is outdated, 'Compare' is the true branch.
