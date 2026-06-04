@@ -287,3 +287,7 @@ Click [here](https://github.com/piccolomo/plotext/blob/master/readme/special.md)
 Then after that, we made some algorithms to like detect if the price rose or not and whose price is growing (we are in process of calculating in terms of percentage of rise). 
 ## C.L.I.C.K.
 CLICK is an open source python library used for making CLIs (hence the name Command Line Interface Creation Kit). I have tried experimenting with it. However due to my limited knowledge of .toml and time constraints (aka. procrastination), I chose not to use it but rather to split the input into 2 and store them in a list.
+
+## Previous repo
+The original request.py when we started was made in a different private repo. I went through a bunch of articles detailing how the git remote command works and how to use it.
+We tried to merge the Compare branch with the main branch however it failed so the Compare branch is now the default branch.
