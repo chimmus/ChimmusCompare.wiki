@@ -1,3 +1,16 @@
+# How to run
+Make sure you have python installed.
+To install the dotenv library:
+```
+pip install dotenv
+```
+To install Plotext:
+```
+pip install plotext
+```
+
+You can download the request.py from [here](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/releases/tag/Tag).
+
 # How to find data for 1 stock
 1. Run the program
 2. You will see this:
