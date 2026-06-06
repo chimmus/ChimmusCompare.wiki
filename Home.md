@@ -6,6 +6,7 @@
     * [How does it work?](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/Documentation#how-does-it-work) 
     * [Thoughts](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/Documentation#thought-process)
 * [How to use](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/How-to-find-data-for-stocks)
+    * [How to run](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/How-to-find-data-for-stocks#how-to-run)
     * [1 stock](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/How-to-find-data-for-stocks#how-to-find-data-for-1-stock)
     * [2 stock comparison](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/How-to-find-data-for-stocks#how-to-find-data-for-1-stock)
 
