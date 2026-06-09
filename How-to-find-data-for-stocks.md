@@ -1,4 +1,6 @@
 # How to run
+Download the latest release from the [releases tab](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/releases).
+
 Make sure you have python installed.
 To install the dotenv library:
 ```
