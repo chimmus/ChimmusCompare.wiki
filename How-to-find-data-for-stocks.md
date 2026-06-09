@@ -23,6 +23,7 @@ python request.py
 
 3. Enter the desired stock symbol
 <img width="316" height="25" alt="image" src="https://github.com/user-attachments/assets/33fd0c33-2a80-40ff-bf73-ccf3e8de0682" />
+
 4. Click enter
 You will receive the data for that stock symbol in the terminal like this:
 <img width="1695" height="834" alt="image" src="https://github.com/user-attachments/assets/0ac8715a-c97a-4c61-b36b-67af2bbcc5db" />
