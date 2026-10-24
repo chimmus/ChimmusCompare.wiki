@@ -1,5 +1,5 @@
 # How to run
-Download the latest release from the [releases tab](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/releases).
+Download the latest release from the [releases tab](https://github.com/chimmus/ChimmusCompare/releases).
 
 Make sure you have python installed.
 To install the dotenv library:
@@ -11,7 +11,7 @@ To install Plotext:
 pip install plotext
 ```
 
-You can download the request.py from [here](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/releases/tag/Tag).
+You can download the request.py from [here](https://github.com/chimmus/ChimmusCompare/releases/tag/Tag).
 
 Change directory using `cd` and then try running:
 ```

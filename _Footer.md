@@ -1,1 +1,1 @@
-[How to find data](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/How-to-find-data-for-stocks)
+[How to find data](https://github.com/chimmus/ChimmusCompare/wiki/How-to-find-data-for-stocks)

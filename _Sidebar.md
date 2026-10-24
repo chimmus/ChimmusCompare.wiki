@@ -4,8 +4,8 @@ Do you have:
 - [Dotenv](https://pypi.org/project/python-dotenv/)
 
 # Other useful links:
-- [Documentation](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/Documentation)
-    - [How it works](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/Documentation#how-does-it-work)
-    - [Explaining thoughts](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/Documentation#thought-process)
-- [How to use](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus/wiki/How-to-find-data-for-stocks)
-- [Repo](https://github.com/Waverley-Christian-College/3-marketstack-api-request-chimmus)
+- [Documentation](https://github.com/chimmus/ChimmusCompare/wiki/Documentation)
+    - [How it works](https://github.com/chimmus/ChimmusCompare/wiki/Documentation#how-does-it-work)
+    - [Explaining thoughts](https://github.com/chimmus/ChimmusCompare/wiki/Documentation#thought-process)
+- [How to use](https://github.com/chimmus/ChimmusCompare/wiki/How-to-find-data-for-stocks)
+- [Repo](https://github.com/chimmus/ChimmusCompare)
