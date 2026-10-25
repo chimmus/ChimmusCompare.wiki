@@ -291,3 +291,4 @@ CLICK is an open source python library used for making CLIs (hence the name Comm
 ## Previous repo
 The original request.py when we started was made in a different private repo. I went through a bunch of articles detailing how the git remote command works and how to use it.
 We tried to merge the Compare branch with the main branch however it failed so the Compare branch is now the default branch.
+New note: I transfered the data back to the private repo and made it public
